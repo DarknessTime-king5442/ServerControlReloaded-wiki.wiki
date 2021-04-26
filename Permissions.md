@@ -22,6 +22,7 @@
 |Kick| ``SCR.Command.Kick``
 |Immune| ``SCR.Command.Immune``
 |Accounts| ``SCR.Command.Accounts``
+|sudo|``SCR.Command.Sudo``
 * ### Tp:
 | Command | Permission |
 | --- | --- |
@@ -87,3 +88,14 @@
 |Thunder|``SCR.Command.Thunder``
 |PlayerRain|``SCR.Command.PlayerRain`` ``SCR.Command.PlayerDay.Other``
 |PlayerSun|``SCR.Command.PlayerSun`` ``SCR.Command.PlayerDay.Other``
+* ### Message:
+| Command | Permission |
+| --- | --- |
+|broadcast|``SCR.Command.Broadcast``
+|SocialSpy|``SCR.Command.SocialSpy``
+|Mail|``SCR.Command.Mail``
+|Ignore|``SCR.Command.Ignore``
+|ClearChat|``SCR.Command.ClearChat``
+|HelpOp|``SCR.Command.Helpop``
+|msg|``SCR.Command.PrivateMessage`` ``SCR.Command.PrivateMessage.Lock``
+|reply|``SCR.Command.PrivateMessage``
