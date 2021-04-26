@@ -20,4 +20,12 @@
 > * /Immune --> ``SCR.Command.Immune``
 > * /Accounts --> ``SCR.Command.Accounts``
 * ### Economy commands:
-*
+> * # Player economy commands:
+> * /Balance --> ``SCR.Command.Economy.Balance`` and ``SCR.Command.Economy.BalanceOther``
+> * /Balancetop --> ``SCR.Command.BalanceTop``
+> * ### Admin economy commands:
+> * /Eco (give/take/set/reset)
+> > * /Eco give --> ``SCR.Command.Economy.Give``
+> > * /Eco take --> ``SCR.Command.Economy.Take``
+> > * /Eco set --> ``SCR.Command.Economy.Set``
+> > * /Eco reset --> ``SCR.Command.Economy.Reset``
