@@ -3,7 +3,7 @@ Please note that this wiki is still under development and we will try our best.
 
 ### Overview
 * What is ServerControlReloaded?
-* How to instal ServerControlReloaded
+* **How to instal [ServerControlReloaded](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/How-to-instal--ServerControlReloaded)**
 * Permissions & Economy
 * How to setup TabList & Scoreboard
 * How to setup TabFormat & ChatFormat
