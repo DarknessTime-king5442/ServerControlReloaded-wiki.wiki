@@ -30,7 +30,7 @@
 > * /tpaAccept ``SCR.Command.TpaAccept``
 > * /tpadeny ``SCR.Command.TpaDeny``
 > * /tpacancel ``SCR.Command.TpaCancel``
-> * /tptoggle ``SCR.Command.TpToggle``
+> * /tptoggle ``SCR.Command.TpToggle`` (bypass ``SCR.Command.TpToggle.Bypass``)
 * ### Economy commands:
 >  ### Player economy commands:
 > * /Balance (player)
@@ -45,3 +45,15 @@
 > > * /Eco set ``SCR.Command.Economy.Set``
 > > * /Eco reset ``SCR.Command.Economy.Reset``
 > * /Multieconomy ``SCR.Command.MultiEconomy``
+* ### Enchantment commands:
+> * /Enchant ``SCR.Command.Enchant``
+> * /EnchantRemove ``SCR.Command.EnchantRemove``
+> * /EnchantRemoveAll ``SCR.Command.EnchantRemoveAll``
+* ### Inventory commands:
+> * /CloseInventory ``SCR.Command.CloseInventory`` 
+> * /ClearInventory (undo/clear/confirm/other) ``SCR.Command.ClearInventory.Inventory`` 
+> > * /ClearInventory undo ``SCR.Command.ClearInventory.Undo`` 
+> > * /ClearInventory (ник) ``SCR.Command.ClearInventory.Other``
+> * /invsee ``SCR.Command.Inventory``
+> * /workbench ``SCR.Command.Workbench``
+> * /anvil ``SCR.Command.Anvil``
