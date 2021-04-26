@@ -1,6 +1,8 @@
 # Page under development
 ## PS:
 * ### All permissions can be edited 
+> > * config.yml
+> > * commands.yml
 ## Commands permissions:
 > ### Admin commands:
 > * /Ban ``SCR.Command.Ban``
