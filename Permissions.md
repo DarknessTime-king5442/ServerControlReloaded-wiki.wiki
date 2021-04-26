@@ -1,8 +1,5 @@
 # Page under development
-## PS:
-* ### All permissions can be edited 
-> > * config.yml
-> > * commands.yml
+* ### All permissions can be edited in plugin files (/plugins/ServerControlReloaded)
 ## Commands permissions:
 > ### Admin commands:
 > * /Ban ``SCR.Command.Ban``
