@@ -22,7 +22,7 @@
 |Kick| ``SCR.Command.Kick``
 |Immune| ``SCR.Command.Immune``
 |Accounts| ``SCR.Command.Accounts``
-* ### Tp commands:
+* ### Tp:
 | Command | Permission |
 | --- | --- |
 |tp| ``SCR.Command.Tp`` ``SCR.Command.Tp.Location`` ``SCR.Command.Tp.Other``
@@ -35,8 +35,8 @@
 |tpadeny| ``SCR.Command.TpaDeny``
 |tpacancel| ``SCR.Command.TpaCancel``
 |tptoggle| ``SCR.Command.TpToggle`` (bypass ``SCR.Command.TpToggle.Bypass``)
-* ### Economy commands:
->  ### Player economy commands:
+* ### Economy:
+>  ### Player:
 | Command | Permission |
 | --- | --- |
 |Balance (player)
@@ -44,7 +44,7 @@
 |Balance (player)| ``SCR.Command.Economy.BalanceOther``
 |Balancetop| ``SCR.Command.BalanceTop``
 |pay| ``SCR.Command.Pay``
->  ### Admin economy commands:
+>  ### Admin:
 | Command | Permission |
 | --- | --- |
 |Eco (give/take/set/reset)|
@@ -52,14 +52,14 @@
 |Eco take| ``SCR.Command.Economy.Take``
 |Eco set| ``SCR.Command.Economy.Set``
 |Eco reset| ``SCR.Command.Economy.Reset``
-|Multieconomy ``SCR.Command.MultiEconomy``
+|Multieconomy| ``SCR.Command.MultiEconomy``
 * ### Enchantment commands:
 | Command | Permission |
 | --- | --- |
 |Enchant| ``SCR.Command.Enchant``
 |EnchantRemove| ``SCR.Command.EnchantRemove``
 |EnchantRemoveAll| ``SCR.Command.EnchantRemoveAll``
-* ### Inventory commands:
+* ### Inventory:
 | Command | Permission |
 | --- | --- |
 |CloseInventory| ``SCR.Command.CloseInventory`` 
@@ -67,7 +67,7 @@
 |invsee| ``SCR.Command.Inventory``
 |workbench| ``SCR.Command.Workbench``
 |anvil| ``SCR.Command.Anvil``
-* ### Gamemode commands:
+* ### Gamemode:
 | Command | Permission |
 | --- | --- |
 |tempgamemode| ``SCR.Command.TempGamemode`` ``SCR.Command.TempGamemode.Info``
@@ -79,3 +79,11 @@
 |gmc| ``SCR.Command.GameModeCreative`` ``SCR.Command.GameModeCreative.Other``
 |gms| ``SCR.Command.GameModeSurvival`` ``SCR.Command.GameModeSurvival.Other``
 |gmsp| ``SCR.Command.GameModeSpectator`` ``SCR.Command.GameModeSpectator.Other``
+* ### Weather:
+| Command | Permission |
+| --- | --- |
+|Rain|``SCR.Command.Rain``
+|Sun|``SCR.Command.Sun``
+|Thunder|``SCR.Command.Thunder``
+|PlayerRain|``SCR.Command.PlayerRain`` ``SCR.Command.PlayerDay.Other``
+|PlayerSun|``SCR.Command.PlayerSun`` ``SCR.Command.PlayerDay.Other``
