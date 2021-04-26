@@ -1,4 +1,4 @@
-# Page under development
+# Page under development (~45-50% completed)
 ### Permissions for commands are editable in `Commands.yml` file*
 #
 ### Admin commands
@@ -110,3 +110,15 @@
 | --- | --- |
 |nick|``SCR.Command.Nickname``
 |nickreset|``SCR.Command.NicknameReset``
+* ### Speed:
+| Command | Permission |
+| --- | --- |
+|WalkSpeed|``SCR.Command.WalkSpeed`` ``SCR.Command.WalkSpeed.Other``
+|FlySpeed|``SCR.Command.FlySpeed`` ``SCR.Command.FlySpeed.Other``
+* ### Time:
+| Command | Permission |
+| --- | --- |
+|Day|SCR.Command.Day
+|Night|SCR.Command.Night
+|PlayerDay|SCR.Command.PlayerDay
+|PlayerNight|SCR.Command.PlayerNight
