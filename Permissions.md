@@ -99,3 +99,14 @@
 |HelpOp|``SCR.Command.Helpop``
 |msg|``SCR.Command.PrivateMessage`` ``SCR.Command.PrivateMessage.Lock``
 |reply|``SCR.Command.PrivateMessage``
+* ### Kill:
+| Command | Permission |
+| --- | --- |
+|kill|``SCR.Command.Kill``
+|KillAll|``SCR.Command.KillAll``
+|Suicide|``SCR.Command.Suicide`` ``SCR.Command.Suicide.other``
+* ### NickName
+| Command | Permission |
+| --- | --- |
+|nick|``SCR.Command.Nickname``
+|nickreset|``SCR.Command.NicknameReset``
