@@ -57,3 +57,11 @@
 > * /invsee ``SCR.Command.Inventory``
 > * /workbench ``SCR.Command.Workbench``
 > * /anvil ``SCR.Command.Anvil``
+* ### Gamemode commands:
+> * /tempgamemode ``SCR.Command.TempGamemode`` ``SCR.Command.TempGamemode.Info``
+> * /gamemode ``SCR.Command.GameMode`` ``SCR.Command.GameMode.Other``
+> * ### Shorcuts for /gamemode (0/1/2/3)
+> > * /gma ``SCR.Command.GameModeAdventure`` ``SCR.Command.GameModeAdventure.Other``
+> > * /gmc ``SCR.Command.GameModeCreative`` ``SCR.Command.GameModeCreative.Other``
+> > * /gms ``SCR.Command.GameModeSurvival`` ``SCR.Command.GameModeSurvival.Other``
+> > * /gmsp ``SCR.Command.GameModeSpectator`` ``SCR.Command.GameModeSpectator.Other``
