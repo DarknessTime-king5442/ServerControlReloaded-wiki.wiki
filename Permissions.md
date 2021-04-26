@@ -1,3 +1,4 @@
+# Page under development
 ## Command permissions:
 * /Ban --> ``SCR.Command.Ban``
 * /Ban-ip --> ``SCR.Command.BanIP``
