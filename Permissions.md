@@ -2,7 +2,6 @@
 ## PS:
 * ### All permissions can be edited 
 ## Commands permissions:
-``[] - required`` ``() - optional``
 > ### Admin commands:
 > * /Ban ``SCR.Command.Ban``
 > * /Ban-ip ``SCR.Command.BanIP``
@@ -29,6 +28,10 @@
 > * /tpa ``SCR.Command.Tpa``
 > * /tpahere ``SCR.Command.TpaHere``
 > * /tpaAll ``SCR.Command.TpaAll``
+> * /tpaAccept ``SCR.Command.TpaAccept``
+> * /tpadeny ``SCR.Command.TpaDeny``
+> * /tpacancel ``SCR.Command.TpaCancel``
+> * /tptoggle ``SCR.Command.TpToggle``
 * ### Economy commands:
 >  ### Player economy commands:
 > * /Balance (player)
