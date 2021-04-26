@@ -135,4 +135,4 @@
 |Setspawn|``SCR.Command.SetSpawn``
 |Setwarp|``SCR.Command.SetWarp``
 |Spawn|``SCR.Command.Spawn``
-|Warp|``SCR.Command.Warp`` SCR.Command.Warp.WarpNamePutHere
+|Warp|``SCR.Command.Warp`` ``SCR.Command.Warp.WarpNamePutHere``
