@@ -1,4 +1,4 @@
-# Page under development (~45-50% completed)
+# Page under development (~50% completed)
 ### Permissions for commands are editable in `Commands.yml` file*
 #
 ### Admin commands
@@ -118,7 +118,21 @@
 * ### Time:
 | Command | Permission |
 | --- | --- |
-|Day|SCR.Command.Day
-|Night|SCR.Command.Night
-|PlayerDay|SCR.Command.PlayerDay
-|PlayerNight|SCR.Command.PlayerNight
+|Day|``SCR.Command.Day``
+|Night|``SCR.Command.Night``
+|PlayerDay|``SCR.Command.PlayerDay``
+|PlayerNight|``SCR.Command.PlayerNight``
+* ### Warps, Homes and Spawn:
+| Command | Permission |
+| --- | --- |
+|Back|``SCR.Command.Back``
+|DelHome|``SCR.Command.DelHome``
+|DelWarp|``SCR.Command.DelWarp``
+|Home|``SCR.Command.Home``
+|HomeOther|``SCR.Command.HomeOther``
+|Homes|``SCR.Command.Homes`` ``SCR.Command.Homes.Other``
+|Sethome|``SCR.Command.SetHome``
+|Setspawn|``SCR.Command.SetSpawn``
+|Setwarp|``SCR.Command.SetWarp``
+|Spawn|``SCR.Command.Spawn``
+|Warp|``SCR.Command.Warp`` SCR.Command.Warp.WarpNamePutHere
