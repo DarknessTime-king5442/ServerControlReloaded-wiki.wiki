@@ -1,11 +1,10 @@
 ### Required
 * Supported server type: 
-* >  CraftBukkit 
-* >  Spigot 
-* >  PaperSpigot (Tuinity, Yatopia..) 
-* >  TacoSpigot 
-
-###  **ServerControl require a compatible version of [TheAPI](https://www.spigotmc.org/resources/✅-theapi-✅-1-7-10-latest.72679/)**
+* >  --> CraftBukkit 
+* >  --> Spigot 
+* >  --> PaperSpigot (Tuinity, Yatopia..) 
+* >  --> TacoSpigot 
+* ### **[TheAPI](https://www.spigotmc.org/resources/✅-theapi-✅-1-7-10-latest.72679/)**
 
 ### Optional
 * Permission plugin (For eg.: PermissionsEx or [LuckPerms](https://luckperms.net/download)).
