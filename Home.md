@@ -1,9 +1,9 @@
-Welcome to NO official wiki for ServerControlReloaded! 
-Please note that this wiki is still under development and we will try our best.
+### Welcome to NO official wiki for ServerControlReloaded! 
+* Please note that this wiki is still under development and we will try our best.
 
-### Overview
-* What is ServerControlReloaded?
-* **How to instal [ServerControlReloaded](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/How-to-instal--ServerControlReloaded)**
+## Overview
+* **[What is ServerControlReloaded?](https://www.spigotmc.org/resources/⚡-server-control-reloaded-⚡-1-7-10-latest.71147/)**
+* ### **How to instal [ServerControlReloaded](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/How-to-instal--ServerControlReloaded)**
 * Permissions & Economy
 * How to setup TabList & Scoreboard
 * How to setup TabFormat & ChatFormat
