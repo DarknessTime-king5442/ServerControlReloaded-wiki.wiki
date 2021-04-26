@@ -11,4 +11,10 @@
 * /Deljail --> ``SCR.Command.DalJail``
 * /Tempjail --> ``SCR.Command.TempJail``
 * /Unjail --> ``SCR.Command.UnJail``
+* /Mute --> ``SCR.Command.Mute``
+* /Tempmute --> ``SCR.Command.TempMute``
+* /UnMute --> ``SCR.Command.UnMute``
+* /Warn --> ``SCR.Command.Warn``
+* /Kick --> ``SCR.Command.Kick``
+* /Immune --> ``SCR.Command.Immune``
 
