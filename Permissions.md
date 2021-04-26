@@ -1,6 +1,9 @@
 # Page under development
+## PS:
+* ### All permissions can be edited 
 ## Commands permissions:
-* ### Admin commands:
+``[] - required`` ``() - optional``
+> ### Admin commands:
 > * /Ban ``SCR.Command.Ban``
 > * /Ban-ip ``SCR.Command.BanIP``
 > * /Tempban ``SCR.Command.TempBan``
@@ -19,6 +22,13 @@
 > * /Kick ``SCR.Command.Kick``
 > * /Immune ``SCR.Command.Immune``
 > * /Accounts ``SCR.Command.Accounts``
+* ### Tp commands:
+> * /tp ``SCR.Command.Tp`` ``SCR.Command.Tp.Location`` ``SCR.Command.Tp.Other``
+> * /tphere ``SCR.Command.TpHere``
+> * /tpAll ``SCR.Command.TpAll``
+> * /tpa ``SCR.Command.Tpa``
+> * /tpahere ``SCR.Command.TpaHere``
+> * /tpaAll ``SCR.Command.TpaAll``
 * ### Economy commands:
 >  ### Player economy commands:
 > * /Balance (player)
@@ -28,7 +38,8 @@
 > * /pay ``SCR.Command.Pay``
 >  ### Admin economy commands:
 > * /Eco (give/take/set/reset)
-> > * /Eco give --> ``SCR.Command.Economy.Give``
-> > * /Eco take --> ``SCR.Command.Economy.Take``
-> > * /Eco set --> ``SCR.Command.Economy.Set``
-> > * /Eco reset --> ``SCR.Command.Economy.Reset``
+> > * /Eco give ``SCR.Command.Economy.Give``
+> > * /Eco take ``SCR.Command.Economy.Take``
+> > * /Eco set ``SCR.Command.Economy.Set``
+> > * /Eco reset ``SCR.Command.Economy.Reset``
+> * /Multieconomy ``SCR.Command.MultiEconomy``
