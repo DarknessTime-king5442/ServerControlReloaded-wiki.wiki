@@ -5,3 +5,4 @@
 * How to setup [TabList](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/TabList) & [Scoreboard](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/ScoreBoard)
 * How to setup [TabFormat](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/TabFormat) & [ChatFormat](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/ChatFormat)
 * [GUIcreator](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/GuiCreator)
+* [Signs](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Signs)
