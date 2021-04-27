@@ -1,5 +1,5 @@
 **TabList supports**
-1. **Colors** `("&<color>", "#HexColor", "&u", "!#HexColor1TexT!#HexColor2")` 
+1. **Colors** `("&<color>", "#HexColor", Rainbow color > "&u", Gradietn > "!#HexColor1TexT!#HexColor2")` 
 2. **And placeholders from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
 
 ## How can I disable TabList?
