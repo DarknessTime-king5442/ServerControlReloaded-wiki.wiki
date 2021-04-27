@@ -144,9 +144,9 @@
 *Permissions for chat are editable in `Config.yml` file*
 | Permission | Description |
 | --- | --- |
-|SCR.Other.Chat.Gradient| Allows you to use gradiented colors (!#ebbd34 1111 !#c934eb) (!HexColor1 TEXT !HexColor2)
-|SCR.Other.Chat.Color| Allows you to use colored text (&a &4 e.t.c)
-|SCR.Other.Chat.Format| Allows you to use formatted text (&b &l &n e.t.c)
-|SCR.Other.Chat.Magic| Allows you to use magic text (&k)
-|SCR.Other.Chat.Rainbow| Allow you to use rainbow text (&u)
-|SCR.Other.Chat.HEX| Allow you to use HEX colors (#HexColorText (Example - > #c934eb12345 or #ebbd34 12345)
+|SCR.Other.Chat.Gradient| Allows use gradiented colors (!#ebbd34 1111 !#c934eb) (!HexColor1 TEXT !HexColor2)
+|SCR.Other.Chat.Color| Allows use colors (&a &4 e.t.c)
+|SCR.Other.Chat.Format| Allows use formatted text (&b &l &n e.t.c)
+|SCR.Other.Chat.Magic| Allows use magic text (&k)
+|SCR.Other.Chat.Rainbow| Allow use rainbow color (&u)
+|SCR.Other.Chat.HEX| Allow use HEX colors (#HexColorText (Example - > #c934eb12345 or #ebbd34 12345)
