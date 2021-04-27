@@ -1,4 +1,4 @@
-# Page under development (~50% completed)
+# Page under development (~75% completed)
 ### Permissions for commands are editable in `Commands.yml` file*
 #
 | Command | Permission |
@@ -130,3 +130,5 @@
 |MW|``SCR.Command.MultiWorlds``
 |Repair|``SCR.Command.Repair`` ``SCR.Command.Repair.Other``
 |ScoreBoard|``SCR.Command.ScoreBoard`` ``SCR.Command.ScoreBoard.Toggle``
+|ActionBar|``SCR.Command.ActionBar`` ``SCR.Command.ActionBar.Toggle``
+|BossBar|``SCR.Command.BossBar`` ``SCR.Command.BossBar.Toggle``
