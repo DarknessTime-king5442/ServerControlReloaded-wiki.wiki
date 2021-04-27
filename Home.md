@@ -7,4 +7,4 @@
 * [Permissions](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Permissions) & [Economy](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Economy)
 * How to setup [TabList](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/TabList) & Scoreboard
 * How to setup TabFormat & ChatFormat
-* How to create a [GUI](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/GuiCreator)
+* [GUIcreator](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/GuiCreator)
