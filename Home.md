@@ -6,5 +6,5 @@
 * **How to install [ServerControlReloaded](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/How-to-instal--ServerControlReloaded)**
 * [Permissions](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Permissions) & [Economy](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Economy)
 * How to setup [TabList](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/TabList) & [Scoreboard](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/ScoreBoard)
-* How to setup TabFormat & ChatFormat
+* How to setup TabFormat & [ChatFormat](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/ChatFormat)
 * [GUIcreator](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/GuiCreator)
