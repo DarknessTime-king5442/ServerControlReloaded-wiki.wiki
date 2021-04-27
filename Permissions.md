@@ -34,8 +34,8 @@
 |tptoggle| ``SCR.Command.TpToggle`` (bypass ``SCR.Command.TpToggle.Bypass``)
 | Command | Permission |
 | --- | --- |
-|Balance (player)
-|Balance| ``SCR.Command.Economy.Balance``
+|Balance|
+|Balance| ``SCR.Command.Economy.Balance`` ``SCR.Command.Balance``
 |Balance (player)| ``SCR.Command.Economy.BalanceOther``
 |Balancetop| ``SCR.Command.BalanceTop``
 |pay| ``SCR.Command.Pay``
@@ -132,3 +132,11 @@
 |ScoreBoard|``SCR.Command.ScoreBoard`` ``SCR.Command.ScoreBoard.Toggle``
 |ActionBar|``SCR.Command.ActionBar`` ``SCR.Command.ActionBar.Toggle``
 |BossBar|``SCR.Command.BossBar`` ``SCR.Command.BossBar.Toggle``
+|Skull|``SCR.Command.Skull``
+|Spawner|``SCR.Command.Spawner``
+|TabList|``SCR.Command.Tablist``
+|TempFly|``SCR.Command.TempFly`` ``SCR.Command.TempFly.Other``
+|Thor|``SCR.Command.Thor``
+|Trash|``SCR.Command.Trash``
+|Vanish|``SCR.Command.Vanish`` ``SCR.Command.Vanish.Other``
+|uuid|``SCR.Command.Uuid``
