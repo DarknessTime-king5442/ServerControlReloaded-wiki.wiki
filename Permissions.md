@@ -31,8 +31,6 @@
 |tpadeny| ``SCR.Command.TpaDeny``
 |tpacancel| ``SCR.Command.TpaCancel``
 |tptoggle| ``SCR.Command.TpToggle`` (bypass ``SCR.Command.TpToggle.Bypass``)
-| Command | Permission |
-| --- | --- |
 |Balance|
 |Balance| ``SCR.Command.Economy.Balance`` ``SCR.Command.Balance``
 |Balance (player)| ``SCR.Command.Economy.BalanceOther``
