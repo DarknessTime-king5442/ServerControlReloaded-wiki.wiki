@@ -10,3 +10,5 @@
 ## Other
 * [GUIcreator](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/GuiCreator)
 * [Signs](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Signs)
+* [BossBar](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/BossBar)
+* [ActionBar](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/ActionBar)
