@@ -1,4 +1,6 @@
-**TabList supports colors `("&<color>", "#HexColor", "&u", "!#HexColor1TexT!#HexColor2")` and placeholders from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
+**TabList supports**
+1. **Colors** `("&<color>", "#HexColor", "&u", "!#HexColor1TexT!#HexColor2")` 
+2. **And placeholders from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
 
 ## How can I disable TabList?
 * _TabList can be fully disabled in file “TabList.yml” by set “Enabled” to “false”._
