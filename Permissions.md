@@ -49,7 +49,8 @@
 |EnchantRemove| ``SCR.Command.EnchantRemove``
 |EnchantRemoveAll| ``SCR.Command.EnchantRemoveAll``
 |CloseInventory| ``SCR.Command.CloseInventory`` 
-|ClearInventory (undo/confirm/other)| ``SCR.Command.ClearInventory.Inventory`` ``SCR.Command.ClearInventory.Other`` ``SCR.Command.ClearInventory.Undo``  
+|ClearInventory (undo/confirm/other)| ``SCR.Command.ClearInventory.Inventory`` ``SCR.Command.ClearInventory.Other`` ``SCR.Command.ClearInventory.Undo`` 
+|EnderChest|``SCR.Command.EnderChest`` 
 |invsee| ``SCR.Command.Inventory``
 |workbench| ``SCR.Command.Workbench``
 |anvil| ``SCR.Command.Anvil``
@@ -94,3 +95,38 @@
 |Setwarp|``SCR.Command.SetWarp``
 |Spawn|``SCR.Command.Spawn``
 |Warp|``SCR.Command.Warp`` ``SCR.Command.Warp.WarpNamePutHere``
+|Chunk|``SCR.Command.Chunks``
+|List|``SCR.Command.List``
+|Ping|``SCR.Command.Ping``
+|Maintenance|``SCR.Command.Maintenance`` ( Bypass ``SCR.Maintenance.Bypass`` )
+|Ram|``SCR.Command.Memory``
+|Seen|``SCR.Command.Seen``
+|ServerControl|``SCR.Command.ServerControl``
+|Staff|``SCR.Command.Staff`` ``SCR.Command.Staff.Vanished``
+|Tps|``SCR.Command.Tps``
+|WhoIs|``SCR.Command.WhoIs``
+|CountryBlocker|``SCR.Command.CountryBlocker``
+|Mirror|``SCR.Command.Mirror``
+|Afk|``SCR.Command.Afk`` ``SCR.Command.Afk.Other`` ( Bypass ``SCR.Command.Afk.Bypass`` )
+|Top|``SCR.Command.Top``
+|Skin|``SCR.Command.Skin`` ``SCR.Command.Skin.Other``
+|Butcher|``SCR.Command.Butcher``
+|ChatLock|``SCR.Command.ChatLock``
+|Exp|``SCR.Command.Exp`` ``SCR.Command.Exp.Set`` ``SCR.Command.Exp.Add`` ``SCR.Command.Exp.Remove`` ``SCR.Command.Exp.Balance``
+|Feed|``SCR.Command.Feed`` ``SCR.Command.Feed.Other``
+|Fly|``SCR.Command.Fly`` ``SCR.Command.Fly.Other``
+|God|``SCR.Command.God`` ``SCR.Command.God.Other``
+|Heal|``SCR.Command.Heal`` ``SCR.Command.Heal.Other``
+|Item|``SCR.Command.Item``
+|Item Name|``SCR.Item.Name``
+|Item Lore|``SCR.Item.Lore``
+|Item Flag|``SCR.Item.Flag``
+|Item Nbt|``SCR.Item.Nbt``
+|Item Durability|``SCR.Item.Durability``
+|Item Type|``SCR.Item.Type``
+|Item Amount|``SCR.Item.Amount``
+|Item Process|``SCR.Item.Process``
+|Kit|``SCR.Command.Kits``
+|MW|``SCR.Command.MultiWorlds``
+|Repair|``SCR.Command.Repair`` ``SCR.Command.Repair.Other``
+|ScoreBoard|``SCR.Command.ScoreBoard`` ``SCR.Command.ScoreBoard.Toggle``
