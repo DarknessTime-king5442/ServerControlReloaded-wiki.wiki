@@ -37,4 +37,4 @@ Text: "&e&l%animation-welcome% &6%playername%"
 2. How can i edit update time of ActionBar?
 * Update time can be edited in file “ActionBar.yml”, section “RefleshTick”
 3. How can i toggle ActionBar?
-* Execute command "/ActionBar toggle"
+* Execute command "/ActionBar"
