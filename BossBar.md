@@ -53,3 +53,5 @@ Text: "&e&l%animation-welcome% &6%playername%"
 * You can enable this feature in file “BossBar.yml” by set “Enabled” to “true”
 2. How can i edit update time of BossBar?
 * Update time can be edited in file “BossBar.yml”, section “RefleshTick”
+3. How can i toggle BossBar?
+* Execute command "/BossBar"
