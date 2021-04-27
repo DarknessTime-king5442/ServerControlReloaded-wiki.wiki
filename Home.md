@@ -5,5 +5,5 @@
 * **[What is ServerControlReloaded?](https://www.spigotmc.org/resources/⚡-server-control-reloaded-⚡-1-7-10-latest.71147/)**
 * **How to install [ServerControlReloaded](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/How-to-instal--ServerControlReloaded)**
 * [Permissions](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Permissions) & [Economy](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Economy)
-* How to setup TabList & Scoreboard
+* How to setup [TabList](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/TabList) & Scoreboard
 * How to setup TabFormat & ChatFormat
