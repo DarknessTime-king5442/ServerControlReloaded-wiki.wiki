@@ -1,9 +1,11 @@
 ### Required
 * Supported server type: 
-* >  --> CraftBukkit 
-* >  --> Spigot 
-* >  --> PaperSpigot (Tuinity, Yatopia..) 
-* >  --> TacoSpigot 
+```
+  --> CraftBukkit 
+  --> Spigot 
+  --> PaperSpigot (Tuinity, Yatopia..) 
+  --> TacoSpigot 
+```
 * ### **[TheAPI](https://www.spigotmc.org/resources/✅-theapi-✅-1-7-10-latest.72679/)**
 
 ### Optional
