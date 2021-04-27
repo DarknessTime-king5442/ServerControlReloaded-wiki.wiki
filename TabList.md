@@ -57,7 +57,7 @@ Footer:
 
 * You can disable modifing of footer in TabList in file “TabList.yml” by set “Footer” to “false”
 
-3.How can I disable modifing of Nametag
+3. How can I disable modifing of Nametag
 
 * You can disable this feature in file “TabList.yml” by set “NameTags” to “false”
 ```
