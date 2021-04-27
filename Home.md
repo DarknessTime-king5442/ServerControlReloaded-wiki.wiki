@@ -7,7 +7,7 @@
 * [Permissions](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Permissions) & [Economy](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Economy)
 * How to setup [TabList](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/TabList) & [Scoreboard](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/ScoreBoard)
 * How to setup [TabFormat](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/TabFormat) & [ChatFormat](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/ChatFormat)
-* How to setup [ActionBar](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/ActionBar) and [BossBar](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/BossBar)
+* How to setup [ActionBar](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/ActionBar) & [BossBar](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/BossBar)
 ## Other
 * [GUIcreator](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/GuiCreator)
 * [Signs](https://github.com/DarknessTime-king5442/ServerControlReloaded/wiki/Signs)
