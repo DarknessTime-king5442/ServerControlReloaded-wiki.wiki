@@ -1,4 +1,3 @@
-# Page under development (~75% completed)
 ## Commands permissions
 *Permissions for commands are editable in `Commands.yml` file*
 | Command | Permission |
