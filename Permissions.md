@@ -151,12 +151,12 @@
 *Permissions for signs are editable in `Config.yml` file*
 | Permission | Description |
 | --- | --- |
-|SCR.Other.Sign.Gradient| Allows use gradiented colors (!#ebbd34 1111 !#c934eb) (!HexColor1 TEXT !HexColor2)
-|SCR.Other.Sign.Color| Allows use colors (&a &4 e.t.c)
-|SCR.Other.Sign.Format| Allows use formatted text (&b &l &n e.t.c)
-|SCR.Other.Sign.Magic| Allows use magic text (&k)
-|SCR.Other.Sign.Rainbow| Allow use rainbow color (&u)
-|SCR.Other.Sign.HEX| Allow use HEX colors (#HexColorText (Example - > #c934eb12345 or #ebbd34 12345)
+|SCR.Other.Sign.Gradient| Allows use gradiented colors on signs (!#ebbd34 1111 !#c934eb) (!HexColor1 TEXT !HexColor2)
+|SCR.Other.Sign.Color| Allows use colors on signs (&a &4 e.t.c)
+|SCR.Other.Sign.Format| Allows use formatted text on signs (&b &l &n e.t.c)
+|SCR.Other.Sign.Magic| Allows use magic text on signs (&k)
+|SCR.Other.Sign.Rainbow| Allow use rainbow color on signs (&u)
+|SCR.Other.Sign.HEX| Allow use HEX colors on signs (#HexColorText (Example - > #c934eb12345 or #ebbd34 12345)
 ## Other permissions
 | Permission | Description |
 | --- | --- |
