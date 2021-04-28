@@ -51,7 +51,7 @@ Footer:
 - '&bTime: &a%time%   &bOnline: &a%online% &0/ &a%max_players%'
 ```
 ## FAQ (frequently asked questions)
-### Questions for tablist "Header", "Footer" and "NameTag"
+### Tablist "Header", "Footer" and "NameTag"
 1. How can i disable modifing of header in TabList
 
 * You can disable modifing of header in TabList in file “TabList.yml” by set “Header” to “false”
@@ -75,7 +75,7 @@ Footer:
     # Modify name of player in tablist
     TabListName: true
 ```
-### Questions for tablist update time
+### Tablist update time
 1. How can i change TabList update time?
 
 * TabList update (reflesh) time can be edited in file “TabList.yml”, section “RerfeshTick”.
@@ -93,7 +93,7 @@ Footer:
     # 20 ticks = 1s
     NameTag: '20'
 ```
-### Questions for tablist sorting
+### Tablist sorting
 1. How can I disable sorting of TabList
 
 * You can disable this feature in file “TabList.yml” by set “Sorting” to “false”
