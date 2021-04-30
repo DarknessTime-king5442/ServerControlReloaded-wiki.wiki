@@ -21,7 +21,10 @@
 |Immune| ``SCR.Command.Immune``
 |Accounts| ``SCR.Command.Accounts``
 |sudo|``SCR.Command.Sudo``
-|tp| ``SCR.Command.Tp`` ``SCR.Command.Tp.Location`` ``SCR.Command.Tp.Other``
+|tp|
+|tp x y z|``SCR.Command.Tp.Location``
+|tp (player)|``SCR.Command.Tp``
+|tp (player) (player) |``SCR.Command.Tp.Other``
 |tphere| ``SCR.Command.TpHere``
 |tpAll| ``SCR.Command.TpAll``
 |tpa| ``SCR.Command.Tpa``
