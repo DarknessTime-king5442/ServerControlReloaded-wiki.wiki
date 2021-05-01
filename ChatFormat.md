@@ -56,3 +56,12 @@ ChatFormat:
         chat: "%playername% &8> &3%message%"
         name: "&cAdmin &6%player%"
 ```
+### With json
+```
+  global:
+    options:
+      enabled: true
+      json: true
+    chat: "[{"text":"%playername%", "hoverEvent":{"action":"show_text","value":"&cMoney: &e%money%\n&cHP: &e%health%"}},{"text":"&r &8&l»&r &e%message%","hoverEvent":{"action":"show_text","value":"&cSent: &e%time%"}}]"
+    name: "%player%"
+```
