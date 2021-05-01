@@ -10,3 +10,23 @@
 5. The suffix appears behind the name in the tab and above the player: ``/tab suffix <groupname> <value>``. For example: ``/tab prefix owner BestOwner``
 6. Now you need to set the groups priority in the tab: ``/tab priorite <groupname> <value>``. Priority can be from A to Z and from a to z ('A' is the highest priority, 'z' is the lowest priority). For example: ``/tab priorite owner A``
 ### All available commands: /tab
+## Setup via ``Tablist.yml``
+```
+Groups:
+  default: # Group name 
+    NameTag:
+      Prefix: "&7&lDefault"
+      Suffix: ""
+    TabList:
+      Prefix: "&7&lDefault"
+      Suffix: "%afk%"
+      Format: "%tab_prefix%%customname%%tab_suffix%"
+  vip:
+    NameTag:
+      Prefix: "&6&lVIP"
+      Suffix: ""
+    TabList:
+      Prefix: "&6&lVIP"
+      Suffix: "%afk%"
+      Format: "%tab_prefix%%customname%%tab_suffix%"
+```
