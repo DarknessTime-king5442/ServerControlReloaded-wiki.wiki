@@ -182,3 +182,4 @@
 |scr.other.signcreate.feed|	Allows you to create feed sign
 |scr.other.signcreate.trash|	Allows you to create trash sign
 |scr.other.signcreate.heal|	Allows you to create heal sign
+|scr.command.gui| Open gui for other player. ``Example: /menu (player)``
