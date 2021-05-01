@@ -140,7 +140,6 @@
 |Trash|``SCR.Command.Trash``
 |Vanish|``SCR.Command.Vanish`` ``SCR.Command.Vanish.Other``
 |uuid|``SCR.Command.Uuid``
-|scr.command.gui| Open gui for other player. ``Example: /menu (player)``
 ## Chat permissions
 *Permissions for chat are editable in `Config.yml` file*
 | Permission | Description |
@@ -183,3 +182,4 @@
 |scr.other.signcreate.feed|	Allows you to create feed sign
 |scr.other.signcreate.trash|	Allows you to create trash sign
 |scr.other.signcreate.heal|	Allows you to create heal sign
+|scr.command.gui| Open gui for other player. ``Example: /menu (player)``
