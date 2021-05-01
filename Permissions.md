@@ -144,6 +144,7 @@
 *Permissions for chat are editable in `Config.yml` file*
 | Permission | Description |
 | --- | --- |
+|SCR.Other.ChattypeBypass| Bypass chat distance or per world chat
 |SCR.Other.Chat.Gradient| Allows use gradiented colors (!#ebbd34 1111 !#c934eb) (!HexColor1 TEXT !HexColor2)
 |SCR.Other.Chat.Color| Allows use colors (&a &4 e.t.c)
 |SCR.Other.Chat.Format| Allows use formatted text (&b &l &n e.t.c)
