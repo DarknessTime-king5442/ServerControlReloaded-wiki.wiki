@@ -56,7 +56,7 @@ ChatFormat:
         chat: "%playername% &8> &3%message%"
         name: "&cAdmin &6%player%"
 ```
-### With json
+### Example with json formatting
 ```
   global:
     options:
