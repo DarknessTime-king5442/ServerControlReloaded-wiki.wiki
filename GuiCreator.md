@@ -14,7 +14,7 @@ GUI:
   <name_gui>:
     title: <title of GUI>
     size: <size of GUI - 9,18,27,36,45,54>
-    update: <amount of ticks> # for update placeholders
+    update: <amount of ticks> # for update placeholders (and raindow color)
     perplayer: <true\false> # shows per player stats
     items:
       <slot/s>:
