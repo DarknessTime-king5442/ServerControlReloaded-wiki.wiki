@@ -116,6 +116,7 @@
 |Feed|``SCR.Command.Feed`` ``SCR.Command.Feed.Other``
 |Fly|``SCR.Command.Fly`` ``SCR.Command.Fly.Other``
 |God|``SCR.Command.God`` ``SCR.Command.God.Other``
+|Give|``SCR.Command.Give``
 |Heal|``SCR.Command.Heal`` ``SCR.Command.Heal.Other``
 |Item|``SCR.Command.Item``
 |Item Name|``SCR.Item.Name``
@@ -140,7 +141,7 @@
 |Trash|``SCR.Command.Trash``
 |Vanish|``SCR.Command.Vanish`` ``SCR.Command.Vanish.Other``
 |Uuid|``SCR.Command.Uuid``
-|Send|``SCR.Command.Send``
+|Send|``SCR.Command.Send`` !!!!  (requires ServerControlRelaoded-Bungee)  !!!!!
 |Portal|``SCR.Command.Portal``
 |ChatNotify|``SCR.Command.ChatNotify`` ``SCR.Command.ChatNotify.Other``
 ## Chat permissions
