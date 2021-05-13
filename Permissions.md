@@ -126,7 +126,7 @@
 |Item Type|``SCR.Item.Type``
 |Item Amount|``SCR.Item.Amount``
 |Item Process|``SCR.Item.Process``
-|Kit|``SCR.Command.Kits``
+|Kit|``SCR.Command.Kits`` ``SCR.Command.Kits.List`` ``SCR.Command.Kits.Give``
 |MW|``SCR.Command.MultiWorlds``
 |Repair|``SCR.Command.Repair`` ``SCR.Command.Repair.Other``
 |ScoreBoard|``SCR.Command.ScoreBoard`` ``SCR.Command.ScoreBoard.Toggle``
@@ -139,7 +139,10 @@
 |Thor|``SCR.Command.Thor``
 |Trash|``SCR.Command.Trash``
 |Vanish|``SCR.Command.Vanish`` ``SCR.Command.Vanish.Other``
-|uuid|``SCR.Command.Uuid``
+|Uuid|``SCR.Command.Uuid``
+|Send|``SCR.Command.Send``
+|Portal|``SCR.Command.Portal``
+|ChatNotify|``SCR.Command.ChatNotify`` ``SCR.Command.ChatNotify.Other``
 ## Chat permissions
 *Permissions for chat are editable in `Config.yml` file*
 | Permission | Description |
