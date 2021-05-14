@@ -63,8 +63,8 @@
 |Rain|``SCR.Command.Rain``
 |Sun|``SCR.Command.Sun``
 |Thunder|``SCR.Command.Thunder``
-|PlayerRain|``SCR.Command.PlayerRain`` ``SCR.Command.PlayerDay.Other``
-|PlayerSun|``SCR.Command.PlayerSun`` ``SCR.Command.PlayerDay.Other``
+|PlayerRain|``SCR.Command.PlayerRain`` ``SCR.Command.PlayerRain.Other``
+|PlayerSun|``SCR.Command.PlayerSun`` ``SCR.Command.PlayerSun.Other``
 |broadcast|``SCR.Command.Broadcast``
 |SocialSpy|``SCR.Command.SocialSpy``
 |Mail|``SCR.Command.Mail``
