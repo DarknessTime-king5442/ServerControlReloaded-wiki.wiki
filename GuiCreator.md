@@ -26,8 +26,10 @@ GUI:
         takeMoney: <true/false>
         cost: <cost of item - vault economy> * require "takeMoney" field
         lore: [lore of item]
+        permission: "my.very.cool.perm"
         # <any/left/right/sleft/sright/middle> <cmd/msg/close/open> [cmd - player/console]<value>
         action: [list of actions on click on item]
+        noPermission: [list of actions on click on item]
         noMoney: [list of actions on click on item if you doesn't have enought money]
 ```
 ## Example GUI
