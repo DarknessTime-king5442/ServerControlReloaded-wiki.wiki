@@ -13,4 +13,8 @@
 |%scr_y%| Shows your "Y" coordinate
 |%scr_z%| Shows your "Z" coordinate
 |%scr_hp%| Shows your HP
-UNDER CONSTRUCTION
+|%scr_food%| Shows your hunger
+|%scr_xp% or %scr_exp%| Shows amount of EXP
+|%scr_level%| Shows EXP level
+|%scr_afk%| Shows afk status ( can be edited in Placeholders.yml )
+|%scr_god%| Shows god status ( can be edited in Placeholders.yml )
