@@ -1,4 +1,4 @@
-### Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+## Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (can be used in all plugins with support [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/))
 | Placeholder | Description |
 |---|---|
 |%scr_customname%| Shows customname of player ( /nickname ``<nick>`` )
@@ -28,3 +28,35 @@
 |%scr_ram_usage%| Shows RAM usage
 |%scr_ram_usage_percentage%| Shows RAM usage in "%"
 |%scr_ram_max%| Shows maximum amount of RAM
+### Internal placeholders (can't be used in other plugins)
+| Placeholder | Description |
+|---|---|
+|%customname%| Shows customname of player ( /nickname ``<nick>`` )
+|%playername%| Shows player nickname (similar to %player_displayname%)
+|%online%| Shows server online
+|%money%| Shows amount of money
+|%ping%| Shows yours ping
+|%playtime%| Shows total played time
+|%max_players%| Shows the number of server slots
+|%world%| Shows the name of the world you are in
+|%x%| Shows your "X" coordinate
+|%y%| Shows your "Y" coordinate
+|%z%| Shows your "Z" coordinate
+|%hp%| Shows your HP
+|%food%| Shows your hunger
+|%xp% or %exp%| Shows amount of EXP
+|%level%| Shows EXP level
+|%afk%| Shows afk status ( can be edited in Placeholders.yml )
+|%god%| Shows god status ( can be edited in Placeholders.yml )
+|%fly%| Shows fly status ( can be edited in Placeholders.yml )
+|%vanish%| Shows vanish status ( can be edited in Placeholders.yml )
+|%time%| Shows server time
+|%date%| Shows date
+|%tps%| Shows TPS
+|%ram_free%| Shows free RAM
+|%ram_free_percentage%| Shows free RAM in "%"
+|%ram_usage%| Shows RAM usage
+|%ram_usage_percentage%| Shows RAM usage in "%"
+|%ram_max%| Shows maximum amount of RAM
+|---|---|
+* You can use PAPI version of placeholders
