@@ -11,7 +11,7 @@ Commands:
     permission: <permission for command - blank for no permission>
 
 GUI:
-  <name_gui>:
+  <gui_name>:
     title: <title of GUI>
     size: <size of GUI - 9,18,27,36,45,54>
     update: <amount of ticks> # for update placeholders (and raindow color)
