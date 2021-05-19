@@ -18,3 +18,13 @@
 |%scr_level%| Shows EXP level
 |%scr_afk%| Shows afk status ( can be edited in Placeholders.yml )
 |%scr_god%| Shows god status ( can be edited in Placeholders.yml )
+|%scr_fly%| Shows fly status ( can be edited in Placeholders.yml )
+|%scr_vanish%| Shows vanish status ( can be edited in Placeholders.yml )
+|%scr_time%| Shows server time
+|%scr_date%| Shows date
+|%scr_tps%| Shows TPS
+|%scr_ram_free%| Shows free RAM
+|%scr_ram_free_percentage%| Shows free RAM in "%"
+|%scr_ram_usage%| Shows RAM usage
+|%scr_ram_usage_percentage%| Shows RAM usage in "%"
+|%scr_ram_max%| Shows maximum amount of RAM
