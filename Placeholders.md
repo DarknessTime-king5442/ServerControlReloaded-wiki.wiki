@@ -1,7 +1,7 @@
 ## Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (can be used in all plugins with support [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/))
 | Placeholder | Description |
 |---|---|
-|%scr_customname%| Shows customname of player ( /nickname ``<nick>`` )
+|%scr_customname%| Shows customname ( /nickname ``<nick>`` )
 |%scr_playername%| Shows player nickname (similar to %player_displayname%)
 |%scr_online%| Shows server online
 |%scr_money%| Shows amount of money
