@@ -49,7 +49,7 @@
 |EnchantRemove| ``SCR.Command.EnchantRemove``
 |EnchantRemoveAll| ``SCR.Command.EnchantRemoveAll``
 |CloseInventory| ``SCR.Command.CloseInventory`` 
-|ClearInventory (undo/confirm/other)| ``SCR.Command.ClearInventory.Inventory`` ``SCR.Command.ClearInventory.Other`` ``SCR.Command.ClearInventory.Undo`` 
+|ClearInventory (undo/confirm/other)|``SCR.Command.ClearInventory`` ``SCR.Command.ClearInventory.Inventory`` ``SCR.Command.ClearInventory.Other`` ``SCR.Command.ClearInventory.Undo`` 
 |EnderChest|``SCR.Command.EnderChest`` 
 |invsee| ``SCR.Command.Inventory``
 |workbench| ``SCR.Command.Workbench``
@@ -188,3 +188,140 @@
 |scr.other.signcreate.trash|	Allows you to create trash sign
 |scr.other.signcreate.heal|	Allows you to create heal sign
 |scr.command.gui| Open gui for other player. ``Example: /menu (player)``
+### Coming soon (Permissions for bypass cooldown)
+| Permission |  |
+| --- | --- |
+| Ban             | ``SCR.other.Ban.cooldown``         |
+| Ban-ip | ``SCR.other.BanIP.cooldown`` |
+| Tempban| ``SCR.other.TempBan.cooldown``
+|Tempbanip| ``SCR.other.TempBanIP.cooldown``
+|Unban| ``SCR.other.UnBan.cooldown``
+|UnBanIP| ``SCR.other.UnBanIP.cooldown``
+|Jail| ``SCR.other.Jail.cooldown``
+|Setjail| ``SCR.other.SetJail.cooldown``
+|Deljail| ``SCR.other.DalJail.cooldown``
+|Tempjail| ``SCR.other.TempJail.cooldown``
+|Unjail| ``SCR.other.UnJail.cooldown``
+|Mute| ``SCR.other.Mute.cooldown``
+|Tempmute| ``SCR.other.TempMute.cooldown``
+|UnMute| ``SCR.other.UnMute.cooldown``
+|Warn| ``SCR.other.Warn.cooldown``
+|Kick| ``SCR.other.Kick.cooldown``
+|Immune| ``SCR.other.Immune.cooldown``
+|Accounts| ``SCR.other.Accounts.cooldown``
+|sudo|``SCR.other.Sudo.cooldown``
+|tp|``SCR.other.Tp.cooldown``
+|tphere| ``SCR.other.TpHere.cooldown``
+|tpAll| ``SCR.other.TpAll.cooldown``
+|tpa| ``SCR.other.Tpa.cooldown``
+|tpahere| ``SCR.other.TpaHere.cooldown``
+|tpaAll| ``SCR.other.TpaAll.cooldown``
+|tpaAccept| ``SCR.other.TpaAccept.cooldown``
+|tpadeny| ``SCR.other.TpaDeny.cooldown``
+|tpacancel| ``SCR.other.TpaCancel.cooldown``
+|tptoggle| ``SCR.other.TpToggle.cooldown``
+|Balance|``SCR.other.Balance.cooldown``
+|Balance (player)| ``SCR.other.Economy.BalanceOther.cooldown``
+|Balancetop| ``SCR.other.BalanceTop.cooldown``
+|pay| ``SCR.other.Pay.cooldown``
+|Eco (give/take/set/reset)| SCR.Command.Economy.cooldown
+|Multieconomy| ``SCR.other.MultiEconomy.cooldown``
+|Enchant| ``SCR.other.Enchant.cooldown``
+|EnchantRemove| ``SCR.other.EnchantRemove.cooldown``
+|EnchantRemoveAll| ``SCR.other.EnchantRemoveAll.cooldown``
+|CloseInventory| ``SCR.other.CloseInventory.cooldown`` 
+|ClearInventory (undo/confirm/other)| ``SCR.other.ClearInventory.cooldown``
+|EnderChest|``SCR.other.EnderChest.cooldown`` 
+|invsee| ``SCR.other.Inventory.cooldown``
+|workbench| ``SCR.other.Workbench.cooldown``
+|anvil| ``SCR.other.Anvil.cooldown``
+|tempgamemode| ``SCR.other.TempGamemode.cooldown``
+|gamemode| ``SCR.other.GameMode.cooldown``
+|gma| ``SCR.other.GameModeAdventure.cooldown``
+|gmc| ``SCR.other.GameModeCreative.cooldown``
+|gms| ``SCR.other.GameModeSurvival.cooldown``
+|gmsp| ``SCR.other.GameModeSpectator.cooldown``
+|Rain|``SCR.other.Rain.cooldown``
+|Sun|``SCR.other.Sun.cooldown``
+|Thunder|``SCR.other.Thunder.cooldown``
+|PlayerRain|``SCR.other.PlayerRain.cooldown``
+|PlayerSun|``SCR.other.PlayerSun.cooldown``
+|broadcast|``SCR.other.Broadcast.cooldown``
+|SocialSpy|``SCR.other.SocialSpy.cooldown``
+|Mail|``SCR.other.Mail.cooldown``
+|Ignore|``SCR.other.Ignore.cooldown``
+|ClearChat|``SCR.other.ClearChat.cooldown``
+|HelpOp|``SCR.other.Helpop.cooldown``
+|msg|``SCR.other.PrivateMessage.cooldown``
+|reply|``SCR.other.PrivateMessage.cooldown``
+|kill|``SCR.other.Kill.cooldown``
+|KillAll|``SCR.other.KillAll.cooldown``
+|Suicide|``SCR.other.Suicide.cooldown``
+|nick|``SCR.other.Nickname.cooldown``
+|nickreset|``SCR.other.NicknameReset.cooldown``
+|WalkSpeed|``SCR.other.WalkSpeed.cooldown``
+|FlySpeed|``SCR.other.FlySpeed.cooldown``
+|Day|``SCR.other.Day.cooldown``
+|Night|``SCR.other.Night.cooldown``
+|PlayerDay|``SCR.other.PlayerDay.cooldown``
+|PlayerNight|``SCR.other.PlayerNight.cooldown``
+|Back|``SCR.other.Back.cooldown``
+|DelHome|``SCR.other.DelHome.cooldown``
+|DelWarp|``SCR.other.DelWarp.cooldown``
+|Home|``SCR.other.Home.cooldown``
+|HomeOther|``SCR.other.HomeOther.cooldown``
+|Homes|``SCR.other.Homes.cooldown``
+|Sethome|``SCR.other.SetHome.cooldown``
+|Setspawn|``SCR.other.SetSpawn.cooldown``
+|Setwarp|``SCR.other.SetWarp.cooldown``
+|Spawn|``SCR.other.Spawn.cooldown``
+|Warp|``SCR.other.Warp.cooldown``
+|Chunk|``SCR.other.Chunks.cooldown``
+|List|``SCR.other.List.cooldown``
+|Ping|``SCR.other.Ping.cooldown``
+|Maintenance|``SCR.other.Maintenance.cooldown``
+|Ram|``SCR.other.Memory.cooldown``
+|Seen|``SCR.other.Seen.cooldown``
+|ServerControl|``SCR.other.ServerControl.cooldown``
+|Staff|``SCR.other.Staff.cooldown``
+|Tps|``SCR.other.Tps.cooldown``
+|WhoIs|``SCR.other.WhoIs.cooldown``
+|CountryBlocker|``SCR.other.CountryBlocker.cooldown``
+|Mirror|``SCR.other.Mirror.cooldown``
+|Afk|``SCR.other.Afk.cooldown``
+|Top|``SCR.other.Top.cooldown``
+|Skin|``SCR.other.Skin.cooldown``
+|Butcher|``SCR.other.Butcher.cooldown``
+|ChatLock|``SCR.other.ChatLock.cooldown``
+|Exp|``SCR.other.Exp.cooldown``
+|Feed|``SCR.other.Feed.cooldown``
+|Fly|``SCR.other.Fly.cooldown``
+|God|``SCR.other.God.cooldown``
+|Give|``SCR.other.Give.cooldown``
+|Heal|``SCR.other.Heal.cooldown``
+|Item|``SCR.other.Item.cooldown``
+|Item Name|``SCR.Item.Name.cooldown``
+|Item Lore|``SCR.Item.Lore.cooldown``
+|Item Flag|``SCR.Item.Flag.cooldown``
+|Item Nbt|``SCR.Item.Nbt.cooldown``
+|Item Durability|``SCR.Item.Durability.cooldown``
+|Item Type|``SCR.Item.Type.cooldown``
+|Item Amount|``SCR.Item.Amount.cooldown``
+|Item Process|``SCR.Item.Process.cooldown``
+|Kit|``SCR.other.Kits.cooldown``
+|MW|``SCR.other.MultiWorlds.cooldown``
+|Repair|``SCR.other.Repair.cooldown``
+|ScoreBoard|``SCR.other.ScoreBoard.cooldown``
+|ActionBar|``SCR.other.ActionBar.cooldown``
+|BossBar|``SCR.other.BossBar.cooldown``
+|Skull|``SCR.other.Skull.cooldown``
+|Spawner|``SCR.other.Spawner.cooldown``
+|TabList|``SCR.other.Tablist.cooldown``
+|TempFly|``SCR.other.TempFly.cooldown``
+|Thor|``SCR.other.Thor.cooldown``
+|Trash|``SCR.other.Trash.cooldown``
+|Vanish|``SCR.other.Vanish.cooldown``
+|Uuid|``SCR.other.Uuid.cooldown``
+|Send|``SCR.other.Send.cooldown``
+|Portal|``SCR.other.Portal``
+|ChatNotify|``SCR.other.ChatNotify.cooldown`` 
