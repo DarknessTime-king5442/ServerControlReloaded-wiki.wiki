@@ -188,7 +188,7 @@
 |scr.other.signcreate.trash|	Allows you to create trash sign
 |scr.other.signcreate.heal|	Allows you to create heal sign
 |scr.command.gui| Open gui for other player. ``Example: /menu (player)``
-### Coming soon (Permissions for bypass cooldown)
+### Permissions for bypass cooldowns
 | Permission |  |
 | --- | --- |
 | Ban             | ``SCR.other.Ban.cooldown``         |
