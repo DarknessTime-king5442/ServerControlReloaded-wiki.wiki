@@ -58,5 +58,4 @@
 |%ram_usage%| Shows RAM usage
 |%ram_usage_percentage%| Shows RAM usage in "%"
 |%ram_max%| Shows maximum amount of RAM
-|---|---|
 * You can use PAPI version of placeholders
