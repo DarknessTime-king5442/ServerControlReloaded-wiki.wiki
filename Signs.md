@@ -2,7 +2,7 @@
 1. Create Warp
 2. Place sign 
 3. Write on first line ``[warp]``
-4. Write on second line ``WaprName``
+4. Write on second line ``WarpName``
 * ![Example](https://i.postimg.cc/Kj3gPDD3/2021-04-27-133422.png)
 ## WorkBench Sign
 1. Place sign 
